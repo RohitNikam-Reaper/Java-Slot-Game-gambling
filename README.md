@@ -82,7 +82,7 @@ This project helped me understand:
 * Testing and recalibrating logic repeatedly to ensure correct behavior
 
 It was one of the most logic-heavy and mentally demanding projects I’ve built so far, but also one of the most interesting.
-
+and also a tough part is to get the curly bracket in place
 ---
 
 ## Future Improvements
